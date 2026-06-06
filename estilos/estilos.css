@@ -1,0 +1,252 @@
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background: linear-gradient(to left, rgb(182, 179, 179),rgb(123, 31, 31),rgb(65, 63, 63));
+}
+
+h1{
+    width: 100%;
+    height: 35px;
+    background: linear-gradient(to right, brown, yellow);
+    text-align: center;
+}
+
+.barra{
+    background-color: rgb(138, 50, 0);
+    height: 220px;
+    width: 250px;
+    margin: 30px 100px;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 10px;
+}
+
+.barra li,a{
+    margin: 10px;
+    text-decoration: none;
+}
+
+.barra a{
+    background-color: rgb(255, 255, 255);
+    width: 100%;
+    height: 5px;
+    border-radius: 5px ;
+}
+
+.grande h2{
+    background:linear-gradient(to right, brown,grey);
+    width: 40%;
+    height: 40px;
+    margin: 30px 30px;
+    text-align: center;
+}
+
+.grande{
+    display: flex;
+}
+
+.grande p{
+    background-color: rgb(82, 111, 83);
+    margin: 30px -10px;
+}
+
+.e{
+    background-color: rgb(104, 35, 35);
+    width: 300px;
+    height: 40px;
+    margin: 30px 40px;
+    text-align: center;
+    font-size: 25px;
+}
+
+.r{
+    width: 100%;
+    height: 190px;
+    font-size: 20px;
+}
+
+h3{
+    width: 100%;
+    height: 40px;
+    font-size: 30px;
+    background-color: rgb(172, 172, 34);
+    text-align: center;
+}
+
+.re{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.re img{
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    margin: 10px;
+    border-radius: 25px;
+}
+
+.re .rem{
+    display: flex;
+    width: 100%;
+    height: 40px;
+    justify-content: center;
+    margin: 0px;
+    font-size: 25px;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.re .jaja{
+    margin: 10px;
+}
+
+.rem .ta{
+    width: 100px;
+    border-radius: 10px;
+    text-align: center;
+    height: 35px;
+    background-color: rgb(138, 35, 35);
+}
+
+.rem .te{
+    width: 150px;
+    border-radius: 10px;
+    text-align: center;
+    height: 35px;
+    background-color: rgb(138, 35, 35);
+}
+
+.rem .ti{
+    width: 100px;
+    border-radius: 10px;
+    text-align: center;
+    height: 35px;
+    background-color: rgb(138, 35, 35);
+}
+
+.rem .to{
+    width: 125px;
+    border-radius: 10px;
+    text-align: center;
+    height: 35px;
+    background-color: rgb(138, 35, 35);
+}
+
+/* TELEFONOS */
+
+@media (max-width: 767px){
+
+    .grande{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .barra{
+        width: 90%;
+        height: auto;
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .grande h2{
+        width: 90%;
+        height: auto;
+        margin: 20px auto;
+    }
+
+    .e{
+        width: 90%;
+        height: auto;
+        margin: 20px auto;
+    }
+
+    .r{
+        height: auto;
+    }
+
+    .re{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .re img{
+        width: 90%;
+        max-width: 320px;
+        height: auto;
+        margin: 10px auto;
+    }
+
+    .re .rem{
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        height: auto;
+    }
+
+    h3{
+        height: auto;
+    }
+}
+
+
+/* TABLETS */
+
+
+@media (min-width: 768px) and (max-width: 1023px){
+
+    .grande{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .barra{
+        margin: 20px;
+    }
+
+    .grande h2{
+        width: 70%;
+        height: auto;
+    }
+
+    .e{
+        width: 70%;
+        height: auto;
+    }
+
+    .r{
+        height: auto;
+    }
+
+    .re{
+        justify-content: center;
+    }
+
+    .re img{
+        width: 300px;
+        height: 200px;
+        object-fit: cover;
+    }
+
+    .re .rem{
+        gap: 30px;
+        flex-wrap: wrap;
+        height: auto;
+    }
+}
+
+/* COMPUTADORAS */
+
+
+@media (min-width: 1024px){
+
+    .grande{
+        display: flex;
+    }
+}
